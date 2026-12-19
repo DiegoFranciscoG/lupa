@@ -73,7 +73,7 @@ jobs:
       - name: T-03, T-04, T-05 y T-09 sobre datos sintéticos
         env:
           # Test-only salt: synthetic data has no real people. Production uses the LUPA_HASH_SALT secret.
-          LUPA_HASH_SALT: 0000000000000000000000000000000000000000000000000000000000000000
+          LUPA_HASH_SALT: '0000000000000000000000000000000000000000000000000000000000000000'
         run: |
           scripts/lupa.sh unit
           scripts/lupa.sh repro
